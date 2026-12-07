@@ -2,12 +2,11 @@ package com.abes.hrmsdatabase.controller;
 
 import com.abes.hrmsdatabase.model.Employee;
 import com.abes.hrmsdatabase.service.EmployeeService;
-import org.springframework.aop.scope.ScopedProxyUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
-@CrossOrigin("http://localhost:5173/")
+@CrossOrigin(origins = "*")
 @RequestMapping("/v1/user/api")
 public class EmployeeController {
     @Autowired
@@ -26,9 +25,7 @@ public class EmployeeController {
 
     @PostMapping("/login")
     public String login(@RequestParam long empid, @RequestParam String password){
-
-         return "";
-
+         return employeeService.login(empid, password);
      }
 
      @GetMapping("findbyid/{empid}")

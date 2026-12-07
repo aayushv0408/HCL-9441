@@ -20,15 +20,12 @@ public class EmployeeService {
         return  employeeRepository.findById(empid).orElse(null);
     }
 
-
-
-    public String verification(Employee emp){
-        if(employeeRepository.existsByEmail(emp.getEmail())){
-                        return "";
+    public String login(long empId, String password) {
+        Employee employee = employeeRepository.findById(empId).orElse(null);
+        if (employee != null && password != null && password.equals(employee.getPassword())) {
+            return "Login successful";
         }
-
-
-                    return "";
+        return "Invalid employee ID or password";
     }
 
 }

@@ -28,6 +28,7 @@ public class Payroll {
     @Column(name = "employee_id", nullable = false)
     private Long employeeId;
 
+    @Column(name = "payroll_month")
     private int month;
 
     private int year;

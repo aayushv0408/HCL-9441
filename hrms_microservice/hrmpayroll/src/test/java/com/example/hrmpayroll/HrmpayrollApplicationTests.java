@@ -3,7 +3,7 @@ package com.example.hrmpayroll;
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
-@SpringBootTest(properties = {
+@SpringBootTest(classes = HrmpayrollApplication.class, properties = {
 		"spring.datasource.url=jdbc:h2:mem:hrmspayrolltest;DB_CLOSE_DELAY=-1",
 		"spring.datasource.username=sa",
 		"spring.datasource.password=",

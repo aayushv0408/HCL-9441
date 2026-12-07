@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.*;
 @FeignClient(name = "hrmsdatabase")
 public interface AttendanceClient {
 
-    @GetMapping("/v1/user/attendance/monthly-summary/{empId}")
+    @GetMapping("/v1/user/api/attendance/employee/{empId}/monthly")
     AttendanceResponse getMonthlyAttendance(
             @PathVariable("empId") Long empId,
             @RequestParam("month") int month,
