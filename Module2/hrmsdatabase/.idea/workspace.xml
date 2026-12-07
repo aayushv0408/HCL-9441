@@ -8,19 +8,34 @@
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hrmsdatabase/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/hrmsdatabase/pom.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/hrmsdatabase/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/hrmsdatabase/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Module3/JwtDemo/.vscode/settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../Module3/JwtDemo/.vscode/settings.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Module3/JwtDemo/backend/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/../../Module3/JwtDemo/backend/mvnw.cmd" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Module3/JwtDemo/backend/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Module3/JwtDemo/backend/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Module3/JwtDemo/backend/src/main/java/com/hcld2/jwtdemo/entity/Post.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Module3/JwtDemo/backend/src/main/java/com/hcld2/jwtdemo/entity/Post.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Module3/JwtDemo/backend/src/main/java/com/hcld2/jwtdemo/entity/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Module3/JwtDemo/backend/src/main/java/com/hcld2/jwtdemo/entity/User.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Module3/JwtDemo/backend/src/main/java/com/hcld2/jwtdemo/repository/PostRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Module3/JwtDemo/backend/src/main/java/com/hcld2/jwtdemo/repository/PostRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Module3/JwtDemo/backend/src/main/java/com/hcld2/jwtdemo/repository/UserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Module3/JwtDemo/backend/src/main/java/com/hcld2/jwtdemo/repository/UserRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/../../Module3/JwtDemo/backend/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../../Module3/JwtDemo/backend/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/e2e/example.spec.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/eslint.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/package-lock.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/playwright.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/public/favicon.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/public/icons.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/src/App.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/src/App.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/src/assets/hero.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/src/assets/react.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/src/assets/vite.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/src/index.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/src/main.jsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Module3/Testing-Frontend/playwrite-demo/vite.config.js" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="3f5d5650-1dd7-4e61-ad99-34d38d50d9ee" value="" />
+    </colors>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
