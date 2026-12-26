@@ -5,6 +5,7 @@ import lombok.*;
 import org.hibernate.annotations.JdbcTypeCode;
 import org.hibernate.type.SqlTypes;
 
+import java.math.BigDecimal;
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.List;
@@ -48,6 +49,19 @@ public class JobPosting {
 
     @Column(name = "employment_type", length = 30)
     private String employmentType;
+
+    @Column(name = "salary_min", precision = 12, scale = 2)
+    private BigDecimal salaryMin;
+
+    @Column(name = "salary_max", precision = 12, scale = 2)
+    private BigDecimal salaryMax;
+
+    @Column(name = "salary_currency", nullable = false, length = 10)
+    @Builder.Default
+    private String salaryCurrency = "INR";
+
+    @Column(name = "max_notice_period_days")
+    private Integer maxNoticePeriodDays;
 
     @Enumerated(EnumType.STRING)
     @Column(name = "job_status", nullable = false, length = 20)

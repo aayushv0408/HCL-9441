@@ -17,6 +17,17 @@ spring:
     multipart:
       max-file-size: 5MB
       max-request-size: 25MB
+  mail:
+    host: ${MAIL_HOST:smtp.gmail.com}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
 
 app:
   jwt:
@@ -26,5 +37,9 @@ app:
     upload-dir: ${APP_FILE_STORAGE_PATH:./uploads}
   gemini:
     api-key: ${GEMINI_API_KEY}
-    model: gemini-2.5-flash
+    model: ${GEMINI_MODEL:gemini-3.8-flash}
     base-url: https://generativelanguage.googleapis.com/v1beta
+  mail:
+    enabled: ${APP_MAIL_ENABLED:false}
+    from: ${APP_MAIL_FROM:no-reply@reshire.local}
+    reply-to: ${APP_MAIL_REPLY_TO:}

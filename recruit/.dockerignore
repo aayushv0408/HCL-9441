@@ -1,0 +1,7 @@
+target/
+frontend/
+uploads/
+.idea/
+.git/
+*.iml
+.env
